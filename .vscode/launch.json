@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "cwd": "${workspaceRoot}",
+            "executable": "${workspaceRoot}/main.elf",
+            "device": "STM32F103C8",
+            "configFiles": ["stm32.cfg"]
+        }
+    ]
+}
